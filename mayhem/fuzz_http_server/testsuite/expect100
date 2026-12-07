@@ -1,0 +1,8 @@
+POST /x/e HTTP/1.1
+Host: a
+Expect: 100-continue
+Content-Length: 0
+
+GET /x/2 HTTP/1.1
+Host: a
+

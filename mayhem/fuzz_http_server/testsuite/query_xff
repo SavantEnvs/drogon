@@ -1,0 +1,4 @@
+GET /x/abc?p=1&q=%20z HTTP/1.1
+Host: a
+X-Forwarded-For: 10.1.2.3, ::1, 2001:db8::1
+

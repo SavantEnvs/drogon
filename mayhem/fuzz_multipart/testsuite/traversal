@@ -1,0 +1,7 @@
+multipart/form-data; boundary="XX"
+--XX
+Content-Disposition: form-data; name="f"; filename="../a/b.txt"
+Content-Transfer-Encoding: binary
+
+zz
+--XX--

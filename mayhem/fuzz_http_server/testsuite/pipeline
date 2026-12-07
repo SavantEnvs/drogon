@@ -1,0 +1,8 @@
+GET /x/1 HTTP/1.1
+Host: a
+
+HEAD /index.html HTTP/1.0
+
+OPTIONS * HTTP/1.1
+Host: a
+

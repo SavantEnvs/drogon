@@ -1,0 +1,9 @@
+project: savantenvs/drogon
+target: csp_view
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/csp_view/testsuite
+cmds:
+  - cmd: /mayhem/csp_view @@
+    afl: true
+    timeout: 10

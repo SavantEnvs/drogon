@@ -1,0 +1,4 @@
+<%inc #include "a.h" %>
+<%c++ auto n = @@.get<std::string>("name"); %>
+<html>[[ name ]] {% n %} <%view sub %></html>
+<%layout main %>

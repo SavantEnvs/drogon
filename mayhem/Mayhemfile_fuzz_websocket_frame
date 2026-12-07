@@ -1,0 +1,9 @@
+project: savantenvs/drogon
+target: fuzz_websocket_frame
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_websocket_frame/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_websocket_frame
+    libfuzzer: true
+    timeout: 10
